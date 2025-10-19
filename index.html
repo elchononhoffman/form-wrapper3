@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Locked Form</title>
+  <!-- CSP to allow docs.google.com but block workspace.google.com -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; frame-src https://docs.google.com; connect-src https://docs.google.com; img-src https://docs.google.com data:; style-src 'self' 'unsafe-inline'; script-src 'self' https://docs.google.com; child-src https://docs.google.com;">
+  <style>
+    html, body {
+      margin:0;
+      height:100%;
+      background:#fff;
+      overflow:hidden;
+    }
+    iframe {
+      border:0;
+      width:100%;
+      height:100%;
+    }
+    /* Prevent selection, copy/paste, and callout menu */
+    * {
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+    body {
+      -webkit-touch-callout: none;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://docs.google.com/forms/d/e/1FAIpQLSchhKABYDQ6j2VGpD9ahTn1R4pqPXg_UA-1T1PUu8e6AX4alA/viewform?embedded=true"
+    sandbox="allow-forms allow-scripts allow-same-origin"
+    referrerpolicy="no-referrer">
+  </iframe>
+</body>
+</html>
